@@ -21,3 +21,8 @@ yarn-error.log
 /.nova
 /.vscode
 /.zed
+
+# INSPINIA template sources and copied assets: kept local, never versioned.
+# Do not add rules ignoring AGENTS.md or docs/ARCHITECTURE.md; they must always be tracked.
+/plantilla/
+/public/assets/inspinia/
